@@ -1,0 +1,15 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "key": {
+    "L": "minecraft:lever",
+    "I": "minecraft:iron_ingot",
+    "R": "minecraft:redstone"
+  },
+  "pattern": [
+    " L ",
+    "IRI",
+    "III"
+  ],
+  "result": { "id": "drone_warfare:remote_control", "count": 1 }
+}

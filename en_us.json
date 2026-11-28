@@ -1,0 +1,9 @@
+{
+  "item.drone_warfare.shahed": "Shahed Drone",
+  "item.drone_warfare.remote_control": "Drone Remote",
+  "item.drone_warfare.fpv_goggles": "FPV Goggles",
+  "entity.drone_warfare.shahed": "Shahed",
+  "message.drone_warfare.launched": "Shahed launched. Hold the remote to steer, right-click it to detonate.",
+  "message.drone_warfare.already_flying": "You already have a Shahed in the air.",
+  "message.drone_warfare.no_drone": "No active Shahed."
+}

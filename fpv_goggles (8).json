@@ -1,0 +1,14 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "key": {
+    "L": "minecraft:leather",
+    "G": "minecraft:glass_pane",
+    "R": "minecraft:redstone"
+  },
+  "pattern": [
+    "LLL",
+    "GRG"
+  ],
+  "result": { "id": "drone_warfare:fpv_goggles", "count": 1 }
+}

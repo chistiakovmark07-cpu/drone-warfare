@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:item/generated",
+  "textures": {
+    "layer0": "drone_warfare:item/fpv_goggles"
+  }
+}

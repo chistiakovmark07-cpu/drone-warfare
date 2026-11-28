@@ -1,0 +1,9 @@
+{
+  "item.drone_warfare.shahed": "Шахед",
+  "item.drone_warfare.remote_control": "Пульт управления",
+  "item.drone_warfare.fpv_goggles": "FPV-очки",
+  "entity.drone_warfare.shahed": "Шахед",
+  "message.drone_warfare.launched": "Шахед запущен. Держи пульт в руке, чтобы направлять, ПКМ с пультом — подрыв.",
+  "message.drone_warfare.already_flying": "Твой шахед уже в воздухе.",
+  "message.drone_warfare.no_drone": "Нет активного шахеда."
+}

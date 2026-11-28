@@ -1,0 +1,20 @@
+{
+  "schemaVersion": 1,
+  "id": "drone_warfare",
+  "version": "${version}",
+  "name": "Drone Warfare",
+  "description": "Shahed loitering drone with FPV goggles and a remote control. Launch it, fly it, detonate it.",
+  "authors": ["SilvXer"],
+  "license": "All-Rights-Reserved",
+  "environment": "*",
+  "entrypoints": {
+    "main": ["com.silvxer.dronewarfare.DroneWarfare"],
+    "client": ["com.silvxer.dronewarfare.client.DroneWarfareClient"]
+  },
+  "depends": {
+    "fabricloader": ">=0.20.1",
+    "minecraft": "26.3",
+    "java": ">=25",
+    "fabric-api": "*"
+  }
+}
